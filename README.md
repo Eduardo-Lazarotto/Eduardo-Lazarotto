@@ -2,7 +2,7 @@
 
 **`Data Analyst | Economics Student`**
 
-My name is Eduardo Lazarotto, I'm 22 years old. I'm an Economics student at PUCPR and work as a Data Analyst, focusing on development, analysis, and data visualization using **SQL, PostgreSQL, Python, Power BI, and Excel**.
+My name is Eduardo Lazarotto, I'm 23 years old. I'm an Economics student at PUCPR and work as a Data Analyst, focusing on development, analysis, and data visualization using **SQL, PostgreSQL, Python, Power BI, and Excel**.
 
 I currently share my projects and research on GitHub, aiming to transform complex data into clear insights to support strategic decisions.
 
